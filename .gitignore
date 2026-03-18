@@ -1,0 +1,29 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.slx.autosave
+*.mex*
+*.p
+!Funciones Proveídas/*.p # Mantener archivos protegidos necesarios para la ejecución si son dependencias
+
+# Data and Signals (Sensitive/Large files)
+Señales/
+*.dat
+*.atr
+*.hea
+*.mat
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Figures and Output
+results/
+*.png
+*.jpg
+*.pdf
+
+# Project specific
+main.asv
+visualizacion_prueba.asv
